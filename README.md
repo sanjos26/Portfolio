@@ -1,6 +1,6 @@
 # Portfolio
-Robotics Software Engineer · Computer Vision · Sensor Fusion · ROS 2
-## Sanjana Joshi — Computer Vision & Sensor Fusion Engineer
+Robotics & Validation Engineer · Sensor Systems · Data Analysis · Python
+## Sanjana Joshi — Mechatronics and Robotics Validation Engineer
 
 🤖 Real-Time Perception · Camera Pipelines · ROS 2 · Autonomous Systems  
 📍 Mountain View, CA | NYU M.S. Mechatronics & Robotics 2025  
